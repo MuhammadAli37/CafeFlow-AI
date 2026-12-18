@@ -1,0 +1,10 @@
+{
+  "name": "cafeflow-ai",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Local cafe management and point-of-sale system",
+  "engines": {"node": ">=22.13.0"},
+  "scripts": {"start": "node server.mjs", "test": "node --test tests/*.test.mjs"},
+  "license": "UNLICENSED"
+}

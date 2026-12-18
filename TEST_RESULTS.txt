@@ -1,0 +1,27 @@
+✔ requires authentication before state access (45.339755ms)
+✔ first administrator setup and duplicate setup prevention (89.563082ms)
+✔ starter menu, inventory and tables have persistent IDs (2.943434ms)
+✔ staff creation, hashed credentials, role permissions (177.388582ms)
+✔ rejects incorrect password and cross-site mutations (41.238651ms)
+✔ customer creation, table reserve and release (5.037082ms)
+✔ order: backend totals, stock deduction, loyalty, table occupancy (4.022116ms)
+✔ occupied table, invalid discount and stock failure leave transactions unchanged (3.856217ms)
+✔ kitchen transitions and completed order frees table (8.433517ms)
+✔ pending cancellation restores ingredient quantities and reverses loyalty (6.415363ms)
+✔ create ingredients, menu items & recipe, adjust stock and record expense (6.798831ms)
+✔ deactivation revokes sessions, logout revokes session (7.181896ms)
+✔ database survives close and reopen (3.224187ms)
+✔ all administrator views render with initial and populated records (109.695229ms)
+✔ cashier and kitchen navigation restricts management views; auth renders (139.675512ms)
+ℹ tests 15
+ℹ suites 0
+ℹ pass 15
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 552.013475
+
+Environment: Node.js v24.24.0. All 15 automated tests passed.
+Browser QA: attempted Playwright/Chromium; the installed launcher has no browser executable. Visual/browser interaction verification could not be completed. The view tests use a lightweight DOM stub and verify rendering paths, not appearance or real DOM interactions.
+No real financial transactions, private customer data, or AI predictions were used.
